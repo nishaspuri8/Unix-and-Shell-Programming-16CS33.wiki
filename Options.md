@@ -12,5 +12,8 @@
 
 ***
 
+![screenshot for u](/nishaspuri8/Unix-and-Shell-Programming-16CS33/blob/master/mknod%20u.png?)
+
+***
 
 ## -p :- create a FIFO 
