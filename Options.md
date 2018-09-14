@@ -16,6 +16,8 @@
 
 ***
 
-## -p :- create a FIFO 
+## -p :- create a FIFO(First In First Out) 
 
 ![screenshot for p](/nishaspuri8/Unix-and-Shell-Programming-16CS33/blob/master/mknod%20p.png?)
+
+***
