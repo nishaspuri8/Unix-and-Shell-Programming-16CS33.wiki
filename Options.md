@@ -8,4 +8,9 @@
 
 ## -c , -u :- create a character (unbuffered) special file.
 
+![screenshot for c](/nishaspuri8/Unix-and-Shell-Programming-16CS33/blob/master/mknod%20c.png)
+
+***
+
+
 ## -p :- create a FIFO 
