@@ -17,3 +17,5 @@
 
 ## In the second form of the mknod command, the p flag is used to create FIFOs (named pipelines).
 
+
+
