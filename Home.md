@@ -1,8 +1,10 @@
 # Welcome to the Unix-and-Shell-Programming-16CS33 wiki!
 
-# User Command :- ## mknod
+# User Command :- mknod
 
-# Purpose :- ##Creates a special file
+# Options :- -b, -c, -u, -p
+
+# Purpose :- Creates a special file
 
 # Description :-
 ## The mknod command makes a directory entry and corresponding i-node for a special file . The first parameter is the name of the name entry device. Select a name that is descriptive of the device . The mknod command has two forms that have different flags.
