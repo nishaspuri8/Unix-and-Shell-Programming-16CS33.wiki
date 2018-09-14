@@ -6,7 +6,7 @@
 
 ## PURPOSE :- Creates a special file
 
-### DESCRIPTION :-
+## DESCRIPTION :-
 The mknod command makes a directory entry and corresponding i-node for a special file . The first parameter is the name of the name entry device. Select a name that is descriptive of the device . The mknod command has two forms that have different flags.
 
 The first form of the mknod command can only be executed by root or a member of the system group. In the first form, the b or c flag is used. The b flag indicates the special file is a block-oriented device (disk, diskette, or tape). The c flag indicates the special file is a character-oriented device (other devices). 
