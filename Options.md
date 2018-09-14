@@ -2,7 +2,7 @@
 
 ## -b :- create a block (buffered) special file. 
 
-![screenshot](/nishaspuri8/Unix-and-Shell-Programming-16CS33/blob/master/mknod%20b.png)
+![screenshot for b](/nishaspuri8/Unix-and-Shell-Programming-16CS33/blob/master/mknod%20b.png)
 
 ***
 
@@ -17,3 +17,5 @@
 ***
 
 ## -p :- create a FIFO 
+
+![screenshot for p](/nishaspuri8/Unix-and-Shell-Programming-16CS33/blob/master/mknod%20p.png?)
